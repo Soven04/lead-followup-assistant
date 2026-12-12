@@ -1,0 +1,11 @@
+expected,transcript
+High,"Rep: Shall I book a demo? Asha: Yes, Monday at 11 works."
+High,"Ravi: We want to buy 20 licences this month. Send the invoice."
+High,"Meera: Our current tool expires Friday. Can we start the signup today?"
+High,"Rep: Ready to go ahead? John: Yes, send me the contract."
+Medium,"Neha: Looks useful, but I need to check with my manager first."
+Medium,"Arjun: Send me a brochure. We might look at it next quarter."
+Medium,"Sara: I like the features. The price worries me, so let me think."
+Low,"Rep: Interested in our CRM? Kiran: No thanks, please don't call again."
+Low,"Vikram: We just signed a three-year deal with another vendor."
+Low,"Rep: Hello, can you hear me? Caller: Sorry, wrong number."

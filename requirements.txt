@@ -1,0 +1,10 @@
+streamlit
+google-genai>=3.9
+pydantic
+python-dotenv
+
+gspread
+
+requests
+
+pytest

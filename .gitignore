@@ -1,0 +1,13 @@
+# Secrets
+.env
+.streamlit/secrets.toml
+# Google key files have random names, so ignore every JSON file...
+*.json
+# ...except the n8n workflow (check it for secrets before committing)
+!n8n/workflow.json
+
+# Virtual environment and Python cache
+venv/
+.venv/
+__pycache__/
+.pytest_cache/
